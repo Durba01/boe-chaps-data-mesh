@@ -1,0 +1,9 @@
+# Azure Databricks Simulation
+pyspark==3.5.0
+delta-spark==3.1.0
+
+# Data Governance & Modelling Simulation
+pydantic==2.6.1
+
+# Synthetic Data Generation (To simulate incoming bank transfers)
+faker==22.6.0

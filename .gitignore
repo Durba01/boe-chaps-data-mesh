@@ -1,0 +1,13 @@
+# Python environment
+.venv/
+__pycache__/
+*.pyc
+
+# Local Data Lake (Never push bank data to GitHub!)
+data_lake/
+spark-warehouse/
+derby.log
+metastore_db/
+
+# Secrets
+.env
