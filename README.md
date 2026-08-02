@@ -32,8 +32,6 @@ This platform demonstrates how to transition from legacy, row-based SQL architec
 * INFRASTRUCTURE: Azure Databricks (Spark 3.5) | Microsoft Purview (Lineage) | Unity Catalog (Access Control)
 =========================================================================================================
 
-Here is the formatted Markdown content for your **README.md**. It is structured with high-impact icons and bold strategic terms to ensure it captures the attention of the Bank of England's hiring managers and technical leadership.
-
 ---
 
 ## 📖 The Narrative: Solving the Bank's Strategic Challenges
