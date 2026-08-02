@@ -51,8 +51,9 @@ class CHAPSPaymentContract(BaseModel):
 
     @field_validator('currency')
     @classmethod
-    def validate_uk_currency(cls, v: str) -> str:
-        if v != "GBP":
-            # For this specific CHAPS data product, we only allow Sterling
-            raise ValueError("CHAPS domestic settlement must be in GBP")
+    def validate_currency(cls, v: str) -> str:
+        # Lead Architect Decision: Support major settlement currencies for interoperability
+        allowed = ['GBP', 'USD', 'EUR']
+        if v not in allowed:
+            raise ValueError(f"Currency {v} is not authorized for this settlement rail.")
         return v

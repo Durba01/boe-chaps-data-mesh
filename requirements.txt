@@ -7,3 +7,6 @@ pydantic==2.6.1
 
 # Synthetic Data Generation (To simulate incoming bank transfers)
 faker==22.6.0
+
+# For creating XML file
+lxml==5.1.0 
